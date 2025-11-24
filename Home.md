@@ -49,5 +49,3 @@ rtype/
 - [Pull Requests](https://github.com/Poker-Cactus/R-type-mirror/pulls)
 
 ---
-
-**EPITECH PROJECT - 2025**
