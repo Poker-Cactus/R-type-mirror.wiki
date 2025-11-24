@@ -5,8 +5,8 @@ Bienvenue sur la documentation du projet R-Type - Un moteur de jeu multi-joueurs
 ## 📚 Table des Matières
 
 ### Pour Commencer
-- **[Guide de Démarrage](HOW_TO_START.md)** - Installation et compilation du projet
-- **[Architecture](ARCHITECTURE.md)** - Structure détaillée du projet
+- **[Guide de Démarrage](How to Start)** - Installation et compilation du projet
+- **[Architecture](Architecture)** - Structure détaillée du projet
 
 ### Documentation Technique
 
