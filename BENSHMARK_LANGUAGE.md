@@ -94,8 +94,3 @@ Summary based on standard benchmarks:
 - In C#, you must fight against the language to prevent the Garbage Collector from interfering
 - For low-level networking, C++ determinism is essential
 
-### **C#'s Place**
-- C# is not "slow". Unity proves you can make amazing games with it
-- But Unity had to write its own technology (DOTS/Burst Compiler) in C++ to "convert" the C# code
-- Since you're building your own engine, you don't have this magic compiler
-- Therefore, C++ is the language to favor for this project
